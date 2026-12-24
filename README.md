@@ -29,6 +29,8 @@ tは通電時間 [s] を表します。
 ROS 2 Jazzyがインストールされている必要があります。
 
 ```bash
+$ sudo apt update
+$ sudo apt install git python3-colcon-common-extensions python3-pytest ros-jazzy-rclpy ros-jazzy-std-msgs
 $ source /opt/ros/jazzy/setup.bash
 $ mkdir -p ~/ros2_ws/src
 $ cd ~/ros2_ws/src

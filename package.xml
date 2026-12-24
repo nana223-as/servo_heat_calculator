@@ -4,7 +4,7 @@
   <name>servo_heat_calculator</name>
   <version>0.0.0</version>
   <description>Calculate servo motor winding heat and power.</description>
-  <maintainer email="s25c1054wk@chibatech.ac.jp">nana223</maintainer>
+  <maintainer email="s25c1054wk@chibatech.ac.jp">Nagomi Shimizu</maintainer>
   <license>BSD-3-Clause</license>
 
   <depend>rclpy</depend>

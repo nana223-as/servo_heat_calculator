@@ -15,7 +15,7 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='nana223',
+    maintainer='Nagomi Shimizu',
     maintainer_email='s25c1054wk@chibatech.ac.jp',
     description='Calculate servo motor winding heat and power.',
     license='BSD-3-Clause',
